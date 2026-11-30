@@ -15,7 +15,6 @@ public final class OutputFormatter {
    */
   public String format(Robot robot) {
     String report = robot.position().x() + " " + robot.position().y() + " " + robot.orientation();
-
     if (robot.lost()) {
       return report + " LOST";
     }

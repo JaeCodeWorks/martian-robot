@@ -104,6 +104,7 @@ public final class InputParser {
     if (tokens.length != 3) {
       throw new InvalidInputException(positionLine.number(), "Expected a robot position such as '1 1 E'.");
     }
+
     Position position = new Position(
         parseNumber(tokens[0], positionLine.number()),
         parseNumber(tokens[1], positionLine.number()));
