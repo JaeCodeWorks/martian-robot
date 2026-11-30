@@ -12,7 +12,7 @@ import java.util.List;
 import static org.assertj.core.api.Assertions.assertThat;
 import static org.assertj.core.api.Assertions.assertThatThrownBy;
 
-class MartianRobotIntTest {
+class MartianRobotTest {
 
   private static final String SAMPLE_INPUT = "sample-input.txt";
   private static final String SAMPLE_OUTPUT = "sample-output.txt";
@@ -112,7 +112,7 @@ class MartianRobotIntTest {
   }
 
   private static List<String> resourceLines(String name) throws IOException {
-    try (InputStream in = MartianRobotIntTest.class.getResourceAsStream("/" + name)) {
+    try (InputStream in = MartianRobotTest.class.getResourceAsStream("/" + name)) {
       assertThat(in).as("test resource " + name).isNotNull();
       return new String(in.readAllBytes(), StandardCharsets.UTF_8).lines().toList();
     }

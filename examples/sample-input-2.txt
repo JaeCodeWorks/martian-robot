@@ -1,0 +1,9 @@
+4 8
+2 3 E
+LFRFF
+4 4 N
+FFFFF
+3 7 E
+FLFFRRF
+0 0 S
+FRF
